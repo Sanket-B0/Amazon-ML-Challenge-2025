@@ -1,0 +1,8 @@
+# Ignore large embedding files to prevent GitHub push errors
+Embeddings/
+
+# Ignore Mac system files (I see a .DS_Store in your student_resource)
+.DS_Store
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
